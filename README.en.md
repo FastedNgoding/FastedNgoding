@@ -18,6 +18,8 @@ Hi! I'm **Nazri**, a passionate student in the world of technology — especiall
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-ff2d20?logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/react-324aa8?logo=react&logoColor=blue)
+![Flutter](https://img.shields.io/badge/Flutter-8b32a8?logo=flutter&logoColor=blue)
 
 ---
 
